@@ -39,7 +39,7 @@ One of the problems with adaptive bed mesh is it does not take into account thin
 recently added support for Orca Slicer adaptive mesh, which applies to START_PRINT only, so the bed mesh will take into account the skirt, brim and purge towers.  
 Line Purge and Smart Park will also take these into account.
 
-For best results define just the MESH_MIN and MESH_MAX parameters and let Simple AF figure out the rest
+For best results define just the `MESH_MIN` and `MESH_MAX` parameters and let Simple AF figure out the rest
 
 ```
 MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptive_bed_mesh_max[0]},{adaptive_bed_mesh_max[1]}
