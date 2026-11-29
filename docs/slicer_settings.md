@@ -43,6 +43,27 @@ This applies to START_PRINT only, and the bed mesh will take into account the sk
 The Line Purge and Smart Park have been updated to respect the mesh parameters from Orca Slicer as well, so that your Line Purge will no longer
 collide with your brim or skirt!
 
+### Configure Min and Max mesh in slicer
+
+![image](assets/images/orcaslicer_adaptive_mesh.png)
+
+!!! note
+
+    You can ignore the Probe point distance that is only relevant if you pass `PROBE_POINTS`, which Simple AF does not recommend, as START_PRINT automatically derives that based on the default bed mesh config.
+
+The Bed mesh min and Bed mesh max example matches the loadcells.cfg `[bed_mesh]` config for the K1, yours will likely be different, this makes sure that OrcaSlicer generates
+mesh min and max values that won't go out of bounds.
+
+## Changes to Start Print
+
+Append the MESH_MIN and MESH_MAX params to start print in orca slicer
+
+![image](assets/images/mesh_min_max_slicer_settings.png)
+
+!!! note
+
+     It shows MESH_MAX on a new line, this is just because OrcaSlicer wraps automatically all the parameters to START_PRINT **must** be on the same line.
+
 For best results define just the `MESH_MIN` and `MESH_MAX` parameters and let Simple AF figure out the rest
 
 ```
