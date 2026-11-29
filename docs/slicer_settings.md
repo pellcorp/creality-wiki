@@ -33,15 +33,24 @@ START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_tempe
 END_PRINT
 ```
 
-## Disable Adaptive Mesh
+## OrcaSlicer Adaptive Bed Mesh
 
-You can pass `BED_MESH_ADAPTIVE=0` in START_PRINT to force a full bed mesh, you can also do this if for instance you are doing
-a multicolour print with a purge tower, so for example:
+One of the problems with adaptive bed mesh is it does not take into account things like skirts, brims and purge towers, you can take advantage of the
+recently added support for Orca Slicer adaptive mesh, which applies to START_PRINT only, so the bed mesh will take into account the skirt, brim and purge towers.  
+Line Purge and Smart Park will also take these into account.
+
+For best results define just the MESH_MIN and MESH_MAX parameters and let Simple AF figure out the rest
 
 ```
-
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single] {if has_wipe_tower}BED_MESH_ADAPTIVE=0{endif}
+MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptive_bed_mesh_max[0]},{adaptive_bed_mesh_max[1]}
 ```
+
+!!! tip
+
+     Do not pass ADAPTIVE=0, ADAPTIVE_MARGIN=0, ALGORITHM or PROBE_COUNT as Simple AF START_PRINT macro does this, adjusting the probe
+     count in the same way that the kalico adaptive bed mesh does.
+
+For more information check out <https://www.orcaslicer.com/wiki/printer_settings/basic%20information/printer_basic_information_adaptive_bed_mesh>
 
 ## Custom Start Print
 
