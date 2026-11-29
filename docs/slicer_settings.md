@@ -62,7 +62,7 @@ Append the MESH_MIN and MESH_MAX params to start print in orca slicer
 
 !!! note
 
-     It shows MESH_MAX on a new line, this is just because OrcaSlicer wraps automatically all the parameters to START_PRINT **must** be on the same line.
+     It shows MESH_MAX on a new line, this is just because OrcaSlicer wraps automatically.  All the parameters to START_PRINT **must** be on the same line.
 
 For best results define just the `MESH_MIN` and `MESH_MAX` parameters and let Simple AF figure out the rest
 
