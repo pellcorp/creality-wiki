@@ -47,7 +47,7 @@ MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptiv
 
 !!! tip
 
-     Do not pass ADAPTIVE=0, ADAPTIVE_MARGIN=0, ALGORITHM or PROBE_COUNT as Simple AF START_PRINT macro does this, adjusting the probe
+     Do not pass `ADAPTIVE=0`, `ADAPTIVE_MARGIN=0`, `ALGORITHM` or `PROBE_COUNT` as Simple AF START_PRINT macro does this, adjusting the probe
      count in the same way that the kalico adaptive bed mesh does.
 
 For more information check out <https://www.orcaslicer.com/wiki/printer_settings/basic%20information/printer_basic_information_adaptive_bed_mesh>
