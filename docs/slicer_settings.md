@@ -36,8 +36,12 @@ END_PRINT
 ## OrcaSlicer Adaptive Bed Mesh
 
 One of the problems with adaptive bed mesh is it does not take into account things like skirts, brims and purge towers, you can take advantage of the
-recently added support for Orca Slicer adaptive mesh, which applies to START_PRINT only, so the bed mesh will take into account the skirt, brim and purge towers.  
-Line Purge and Smart Park will also take these into account.
+recently added support for Orca Slicer adaptive mesh.  
+
+This applies to START_PRINT only, and the bed mesh will take into account the skirt, brim and purge towers.
+
+The Line Purge and Smart Park have been updated to respect the mesh parameters from Orca Slicer as well, so that your Line Purge will no longer
+collide with your brim or skirt!
 
 For best results define just the `MESH_MIN` and `MESH_MAX` parameters and let Simple AF figure out the rest
 
@@ -45,7 +49,7 @@ For best results define just the `MESH_MIN` and `MESH_MAX` parameters and let Si
 MESH_MIN={adaptive_bed_mesh_min[0]},{adaptive_bed_mesh_min[1]} MESH_MAX={adaptive_bed_mesh_max[0]},{adaptive_bed_mesh_max[1]}
 ```
 
-!!! tip
+!!! note
 
      Do not pass `ADAPTIVE=0`, `ADAPTIVE_MARGIN=0`, `ALGORITHM` or `PROBE_COUNT` as Simple AF START_PRINT macro does this, adjusting the probe
      count in the same way that the kalico adaptive bed mesh does.
