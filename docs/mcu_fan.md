@@ -38,7 +38,6 @@ And add this config:
 [temperature_fan _mcu_fan]
 pin: PB2
 kick_start_time: 0.8
-off_below: 0.1
 #max_power 1.0
 sensor_type: temperature_mcu
 control: pid
