@@ -29,6 +29,43 @@ line on the bed so plastic on the tip doesn't throw off the load cell taps.
 
     The load cell wipe needs an up to date [Kalico](kalico.md), with an older Kalico the wipe is skipped with a message telling you to update.
 
+### CFS Kit Brush
+
+The CFS kit moves the brush. To wipe on it, set `variable_cfs` to `True` in the `[gcode_macro _LOAD_CELL_WIPE_VARIABLES]` in
+`loadcells_wipe.cfg` and Save and Restart.
+
+| Printer | The brush starts at |
+|---------|---------------------|
+| K1      | X60 Y225            |
+| K1 Max  | X68 Y304.5          |
+
+`variable_cfs_size` is the length of the brush in mm: `46` for the brush included in the kit, or `0` for the length stock
+firmware assumes (16 on a K1, 26 on a K1 Max).
+
+The K1 Max position is used when your Y travel is over 300. If your K1 Max has less Y travel, set the brush line yourself.
+
+### Setting the brush line yourself
+
+To find the coordinates of your brush:
+
+1. Home the printer and raise the nozzle well above the brush, for example with `G1 Z10 F600`.
+2. Jog X and Y until the nozzle is over the left end of the brush, and note the X and Y shown in your web interface.
+3. Jog until the nozzle is over the right end of the brush, and note the X and Y again.
+
+Set these in the `[gcode_macro _LOAD_CELL_WIPE_VARIABLES]` in `loadcells_wipe.cfg` and Save and Restart.
+
+```
+variable_brush_override: True
+variable_brush_start_x: <left end X>
+variable_brush_start_y: <left end Y>
+variable_brush_end_x: <right end X>
+variable_brush_end_y: <right end Y>
+```
+
+The override replaces the other brush positions. The wipe always brushes left to right, so start x must be less than end x.
+The scrub stays 5mm inside each end, so the brush line must be longer than 10mm.
+Check your printer has clearance to those coordinates before trying to do a print.
+
 ### Where it wipes
 
 | Setup                                                                         | Wipe                                                       |
