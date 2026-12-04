@@ -54,13 +54,19 @@ So your [adxl345] should look like:
 
 !!! note
 
-     Cartographer V4.2 uses lis2dw instead of adxl345 so your [adxl345] should be replaced with [lis2dw] and requires firmware 6.3.0 which should look like:
+     Cartographer V4.2 uses lis2dw instead of adxl345 so your [adxl345] should be replaced with [lis2dw] which should look like:
 
  ```
  [lis2dw]
  i2c_mcu: cartographer
  i2c_bus: i2c1_PA13_PA14
  i2c_address: 25
+ ```
+
+In `[resonance_tester]`, change `accel_chip` to:
+
+ ```
+ accel_chip: lis2dw
  ```
 
 We do not know if this is a good idea, we just know it's possible!
