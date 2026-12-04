@@ -88,6 +88,7 @@ If all looks correct, press Enter again.
 
     - For V3 probes choose `5.0.0`
     - For V4 probes choose `6.0.0`
+    - For V4.2 probes choose `6.3.0`
 
     Its quite likely newer firmware will work fine but we have never tested it!
 
