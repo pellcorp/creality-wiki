@@ -212,7 +212,7 @@ the lite variant of the firmware, which you can do on the printer via the [carto
 
 !!! warning "Recalibration cleanup"
 
-    Make sure you remove these from the save config section of `printer.cfg`:
+    If you are recalibrating, make sure you remove these from the save config section of `printer.cfg`:
 
     - `[cartographer scan_model default]`
     - `[cartographer touch_model default]`
@@ -229,7 +229,7 @@ the lite variant of the firmware, which you can do on the printer via the [carto
 --steps--
 
 1. Run the `STOP_CAMERA` macro to stop the camera
-2. Home X Y (`G28 X Y`)
+2. Home X Y (`G28 X Y`) - the toolhead will **not** be in the middle of the bed yet, that is expected!
 3. Heat Nozzle to 148c (`M109 S148`) so that any filament can be removed from nozzle
 4. Run `CARTOGRAPHER_SCAN_CALIBRATE`
    Follow the [Paper Test Method](https://docs.kalico.gg/Bed_Level.html#the-paper-test)
