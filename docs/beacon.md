@@ -147,8 +147,8 @@ To run the script, you must use the following command:
 
  The following calibration steps are required to setup a new printer:
 
-- [Manual Bed Tramming](#manual-bed-tramming)
 - [Beacon Calibrate](#beacon-calibrate)
+- [Manual Bed Tramming](#manual-bed-tramming)
 - [PID Tuning and Input Shaping](#pid-tuning-and-input-shaping)
 
 --8<-- "snippets/probe/manual_bed_tramming.md"

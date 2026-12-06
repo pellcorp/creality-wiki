@@ -107,11 +107,11 @@ If you've installed Guilouz's Helper Script, or installed Fluidd or Mainsail thr
 
 The following calibration steps are required to setup a new printer:
 
-- [Manual Bed Tramming](#manual-bed-tramming)
 - [Check the Load Cells](#check-the-load-cells)
 - [Calibrate the Load Cells](#calibrate-the-load-cells)
 - [Probe Accuracy](#probe-accuracy)
 - [Test the Probe](#test-the-probe)
+- [Manual Bed Tramming](#manual-bed-tramming)
 - [Bed Mesh](#bed-mesh)
 - [PID Tuning and Input Shaping](#pid-tuning-and-input-shaping)
 
