@@ -206,9 +206,9 @@ the lite variant of the firmware, which you can do on the printer via the [carto
 
  The following calibration steps are required to setup a new printer:
 
-- [Manual Bed Tramming](#manual-bed-tramming)
  - [Scan calibration](#scan-calibration)
  - [Touch Calibration](#touch-calibration)
+- [Manual Bed Tramming](#manual-bed-tramming)
 
 !!! warning "Recalibration cleanup"
 

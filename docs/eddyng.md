@@ -137,8 +137,8 @@ To use Simple AF with EddyNG, you will need to flash your eddy with new firmware
 
 The following calibration steps are required to setup a new printer:
 
-- [Manual Bed Tramming](#manual-bed-tramming)
 - [Probe Eddy NG Setup](#probe-eddy-ng-setup)
+- [Manual Bed Tramming](#manual-bed-tramming)
 - [PID Tuning and Input Shaping](#pid-tuning-and-input-shaping)
 
 ### Probe Eddy NG Setup
