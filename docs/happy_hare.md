@@ -38,19 +38,6 @@ CONFIG_SERVICE_MOONRAKER=S56moonraker_service CONFIG_SERVICE_KLIPPER=S55klipper_
 
 TODO
 
-## Enable MMU in GrumpyScreen
-
-To access the MMU panel in grumpyScreen you must modify the grumpyscreen.ini to specify `backend: hh`:
-
-![image](assets/images/grumpyscreen_hh_mmu.png)
-
-Restart GrumpyScreen after making this change
-
-!!! tip
-
-    You can restart GrumpyScreen via the Services menu in Fluidd or Mainsail, you can also Restart GUI from GrumpyScreen
-
-When you restart GrumpyScreen there will be a MMU icon on the left panel, it will be grayed out until klipper starts
-and GrumpyScreen sees the required MMU configuration registered.
+## MMU in GrumpyScreen
 
 ![image](assets/images/grumpyscreen_mmu.png)
