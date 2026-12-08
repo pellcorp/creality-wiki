@@ -68,7 +68,7 @@ The Ender 3 V3 keeps using its physical endstop for homing Z, the load cells are
 
 ### Ender 5 Max
 
-!!! klipper-error "Returning to Stock"
+!!! klipper-error "Returning to Stock is not possible"
 
     We have only just become aware that creality did not ship default firmware for the Ender 5 Max, this mean that you very likely cannot flash back
     to stock after installing Simple AF.   We are investigating whether its possible to build our own stock firmware for the Ender 5 Max but it might not 
