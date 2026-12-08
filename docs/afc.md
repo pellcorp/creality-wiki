@@ -1,17 +1,12 @@
 # AFC
 
-Simple AF is adding full MMU support for AFC, initially this support is documenting how to install AFC and enable MMU panels in grumpyscreen, but we are working on docs and hooks and things to make
-this support more streamlined and polished.
+AFC is the underlying software Simple AF uses to run your MMU.
 
 For more information head to <https://github.com/AFCProject/AFC-Klipper-Add-On>
 
 !!! note
 
-    For Simple AF for RPI follow the AFC official installation guide instead.
-
-## CFS Support
-
-A community member is working on porting CFS to work with AFC, so far the results are looking promising, check out the issue <https://github.com/pellcorp/creality/issues/1709> to follow our progress.
+    For Simple AF for RPI follow the [AFC official installation guide](https://www.afcproject.dev/installation/getting-started.html) instead.
 
 ## Install
 

@@ -182,6 +182,7 @@ nav:
   - Klicky:
       - klicky.md
       - klicky_wiring.md
+  - CFS: cfs.md
   - Rpi:
       - Setup:
           - rpi.md
