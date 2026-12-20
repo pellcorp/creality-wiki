@@ -28,14 +28,7 @@ cd /root/AFC-Klipper-Add-On
 
 ## Filament runout
 
-AFC handles filament runout, you must remove the Simple AF filament runout detection otherwise your print will pause every time there is a filament swap, if you
-are going to be permanently using AFC with your printer then you should disable the `filament_switch_sensor filament_sensor`, its easy enough to just set
-`pause_on_runout: false`
-
-### Temporary
-
-If however you want to use AFC temporarily with your printer by commenting the AFC include and switching back to single filament mode, that is possible
-with a custom filament_switch_sensor configuration:
+To cater for both bypass and potentially the ability to disable AFC entirely you can define the filament sensor thus:
 
 ```
 [filament_switch_sensor filament_sensor]
