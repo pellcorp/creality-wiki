@@ -41,11 +41,7 @@ with a custom filament_switch_sensor configuration:
 [filament_switch_sensor filament_sensor]
 pause_on_runout: false
 smart: true
-runout_gcode:
-    {% if 'AFC' not in printer %}
-    PAUSE
-    _ON_FILAMENT_RUNOUT
-    {%endif %}
+runout_gcode: _ON_MMU_FILAMENT_RUNOUT
 ```
 
 ## MMU in GrumpyScreen
