@@ -2,6 +2,10 @@
 
 The Simple AF installer can install AFC and set it up for a K1, K1C, K1 SE or K1 Max fitted with the CFS Upgrade Kit, with the CFS box or any other AFC unit.
 
+!!! klipper-error "Experimental"
+
+    THIS IS EXPERIMENTAL AND ASSUMES YOU HAVE THE K1 CFS UPGRADE KIT
+
 !!! klipper-error "Warning"
 
     This was made and tested with load cells. If your toolhead cannot reach the cutter, your printer is not compatible. Rear mounted probes are not supported.
