@@ -16,7 +16,7 @@ This guide assumes you have a K1, K1C, K1SE or K1 Max and you are running stock 
 
 - The CFS Upgrade Kit
 - An AFC unit, such as the CFS box or an HTLF
-- Load cells or a side mounted probe. The SkeletorMK7 mount, and the Klicky mount on a K1 Max, are not supported.
+- Load cells or a side mounted probe. The front mounted SkeletorMK7 mount, and the Klicky mount on a K1 Max, are not supported because the toolhead cannot reach the purge position.
 
 ## Installation
 
